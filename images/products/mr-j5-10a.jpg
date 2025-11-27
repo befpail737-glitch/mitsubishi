@@ -1,0 +1,13 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+  <rect x="50" y="50" width="300" height="200" fill="#F8F8F8" stroke="#004C97" stroke-width="2"/>
+  <rect x="70" y="70" width="260" height="80" fill="#E60012"/>
+  <rect x="80" y="80" width="240" height="60" fill="#004C97"/>
+  <text x="200" y="115" text-anchor="middle" fill="white" font-size="18" font-family="Arial" font-weight="bold">MR-J5-10A</text>
+  <g stroke="#004C97" stroke-width="2">
+    <circle cx="120" cy="180" r="20" fill="#FFFFFF"/>
+    <circle cx="200" cy="180" r="20" fill="#FFFFFF"/>
+    <circle cx="280" cy="180" r="20" fill="#FFFFFF"/>
+  </g>
+  <text x="200" y="270" text-anchor="middle" fill="#666666" font-size="14" font-family="Arial">Mitsubishi Servo Drive</text>
+</svg>

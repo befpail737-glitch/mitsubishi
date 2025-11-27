@@ -1,0 +1,31 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="400" fill="#F8F8F8"/>
+  <rect x="50" y="50" width="500" height="300" fill="#FFFFFF" stroke="#004C97" stroke-width="2"/>
+  
+  <!-- Battery cells -->
+  <g fill="#E60012" stroke="#004C97" stroke-width="1">
+    <rect x="100" y="100" width="40" height="80" rx="5"/>
+    <rect x="150" y="100" width="40" height="80" rx="5"/>
+    <rect x="200" y="100" width="40" height="80" rx="5"/>
+    <rect x="250" y="100" width="40" height="80" rx="5"/>
+    <rect x="300" y="100" width="40" height="80" rx="5"/>
+    <rect x="350" y="100" width="40" height="80" rx="5"/>
+    <rect x="400" y="100" width="40" height="80" rx="5"/>
+  </g>
+  
+  <!-- Connections -->
+  <g stroke="#004C97" stroke-width="2">
+    <line x1="140" y1="140" x2="150" y2="140"/>
+    <line x1="190" y1="140" x2="200" y2="140"/>
+    <line x1="240" y1="140" x2="250" y2="140"/>
+    <line x1="290" y1="140" x2="300" y2="140"/>
+    <line x1="340" y1="140" x2="350" y2="140"/>
+    <line x1="390" y1="140" x2="400" y2="140"/>
+  </g>
+  
+  <!-- Control unit -->
+  <rect x="200" y="220" width="200" height="60" fill="#004C97" rx="5"/>
+  <text x="300" y="255" text-anchor="middle" fill="white" font-size="16" font-family="Arial" font-weight="bold">Mitsubishi PLC Control</text>
+  
+  <text x="300" y="370" text-anchor="middle" fill="#666666" font-size="14" font-family="Arial">Li-ion Battery Manufacturing Solution (iQ-R + J5 Servo Synchronized Control)</text>
+</svg>

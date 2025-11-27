@@ -1,0 +1,20 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="400" fill="#F8F8F8"/>
+  <rect x="50" y="50" width="500" height="300" fill="#FFFFFF" stroke="#004C97" stroke-width="2"/>
+  
+  <!-- Efficiency improvement graphic -->
+  <circle cx="200" cy="200" r="50" fill="#E60012" stroke="#000" stroke-width="2"/>
+  <text x="200" y="205" text-anchor="middle" fill="#FFFFFF" font-size="16" font-family="Arial" font-weight="bold">-15%</text>
+  <text x="200" y="225" text-anchor="middle" fill="#000" font-size="12" font-family="Arial">Power Loss</text>
+  
+  <circle cx="400" cy="200" r="50" fill="#00A0E3" stroke="#000" stroke-width="2"/>
+  <text x="400" y="205" text-anchor="middle" fill="#FFFFFF" font-size="16" font-family="Arial" font-weight="bold">+15%</text>
+  <text x="400" y="225" text-anchor="middle" fill="#000" font-size="12" font-family="Arial">Efficiency</text>
+  
+  <!-- IGBT symbol -->
+  <rect x="180" y="100" width="40" height="60" fill="#004C97"/>
+  <rect x="380" y="100" width="40" height="60" fill="#004C97"/>
+  
+  <!-- Title -->
+  <text x="300" y="370" text-anchor="middle" fill="#666666" font-size="14" font-family="Arial">Mitsubishi 7th Generation IGBT - 15% Efficiency Improvement</text>
+</svg>

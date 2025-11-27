@@ -1,0 +1,45 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="400" fill="#F8F8F8"/>
+  <rect x="50" y="50" width="500" height="300" fill="#FFFFFF" stroke="#004C97" stroke-width="2"/>
+  
+  <!-- Heat Sink -->
+  <rect x="100" y="200" width="400" height="80" fill="#A9A9A9" stroke="#000" stroke-width="1"/>
+  
+  <!-- Fins -->
+  <g stroke="#696969" stroke-width="2">
+    <line x1="120" y1="200" x2="120" y2="150"/>
+    <line x1="150" y1="200" x2="150" y2="150"/>
+    <line x1="180" y1="200" x2="180" y2="150"/>
+    <line x1="210" y1="200" x2="210" y2="150"/>
+    <line x1="240" y1="200" x2="240" y2="150"/>
+    <line x1="270" y1="200" x2="270" y2="150"/>
+    <line x1="300" y1="200" x2="300" y2="150"/>
+    <line x1="330" y1="200" x2="330" y2="150"/>
+    <line x1="360" y1="200" x2="360" y2="150"/>
+    <line x1="390" y1="200" x2="390" y2="150"/>
+    <line x1="420" y1="200" x2="420" y2="150"/>
+    <line x1="450" y1="200" x2="450" y2="150"/>
+    <line x1="480" y1="200" x2="480" y2="150"/>
+  </g>
+  
+  <!-- Power Module -->
+  <rect x="200" y="220" width="200" height="40" fill="#E60012" stroke="#000" stroke-width="1"/>
+  <text x="300" y="245" text-anchor="middle" fill="#FFFFFF" font-size="14" font-family="Arial" font-weight="bold">IGBT Module</text>
+  
+  <!-- Fan -->
+  <circle cx="470" cy="180" r="25" fill="#004C97" stroke="#000" stroke-width="2"/>
+  <circle cx="470" cy="180" r="10" fill="#FFFFFF"/>
+  <text x="470" y="185" text-anchor="middle" fill="#000" font-size="8" font-family="Arial">Fan</text>
+  
+  <!-- Heat Flow Arrows -->
+  <g stroke="#FF4500" stroke-width="2" fill="#FF4500">
+    <polygon points="300,140 295,130 305,130"/>
+    <polygon points="350,140 345,130 355,130"/>
+    <polygon points="400,140 395,130 405,130"/>
+  </g>
+  
+  <!-- Labels -->
+  <text x="300" y="120" text-anchor="middle" fill="#FF4500" font-size="14" font-family="Arial" font-weight="bold">Heat Flow</text>
+  <text x="470" y="220" text-anchor="middle" fill="#004C97" font-size="14" font-family="Arial" font-weight="bold">Cooling</text>
+  <text x="300" y="370" text-anchor="middle" fill="#666666" font-size="14" font-family="Arial">IGBT Thermal Management Solution</text>
+</svg>

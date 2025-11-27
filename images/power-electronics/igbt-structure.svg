@@ -1,0 +1,34 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="400" fill="#F8F8F8"/>
+  <rect x="50" y="50" width="500" height="300" fill="#FFFFFF" stroke="#004C97" stroke-width="2"/>
+  
+  <!-- IGBT Symbol -->
+  <g transform="translate(150, 150)">
+    <rect x="-40" y="-30" width="80" height="60" fill="#E60012" rx="5"/>
+    <rect x="-25" y="-40" width="50" height="20" fill="#004C97"/>
+    <rect x="-25" y="20" width="50" height="20" fill="#004C97"/>
+    <circle cx="0" cy="0" r="15" fill="#FFFFFF" stroke="#000" stroke-width="1"/>
+    <text x="0" y="5" text-anchor="middle" fill="#000" font-size="14" font-family="Arial" font-weight="bold">IGBT</text>
+  </g>
+  
+  <!-- Circuit Connections -->
+  <g stroke="#004C97" stroke-width="3">
+    <line x1="100" y1="200" x2="125" y2="200"/>
+    <line x1="225" y1="200" x2="275" y2="200"/>
+    <line x1="325" y1="200" x2="375" y2="200"/>
+    <line x1="425" y1="200" x2="470" y2="200"/>
+  </g>
+  
+  <!-- Control Circuit -->
+  <g fill="#004C97">
+    <rect x="80" y="160" width="40" height="20"/>
+    <rect x="230" y="160" width="40" height="20"/>
+    <rect x="330" y="160" width="40" height="20"/>
+  </g>
+  
+  <!-- Labels -->
+  <text x="100" y="150" text-anchor="middle" fill="#004C97" font-size="16" font-family="Arial" font-weight="bold">Gate Driver</text>
+  <text x="250" y="150" text-anchor="middle" fill="#004C97" font-size="16" font-family="Arial" font-weight="bold">Protection</text>
+  <text x="350" y="150" text-anchor="middle" fill="#004C97" font-size="16" font-family="Arial" font-weight="bold">Control</text>
+  <text x="300" y="370" text-anchor="middle" fill="#666666" font-size="14" font-family="Arial">IGBT Module Structure Diagram</text>
+</svg>

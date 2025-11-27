@@ -1,0 +1,12 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+  <rect x="50" y="50" width="300" height="200" fill="#F8F8F8" stroke="#004C97" stroke-width="2"/>
+  <rect x="70" y="70" width="260" height="80" fill="#E60012"/>
+  <rect x="80" y="80" width="240" height="60" fill="#004C97"/>
+  <text x="200" y="115" text-anchor="middle" fill="white" font-size="18" font-family="Arial" font-weight="bold">FR-A800-00037</text>
+  <g stroke="#004C97" stroke-width="2">
+    <rect x="100" y="170" width="200" height="30" fill="#FFFFFF"/>
+    <path d="M100 185 Q200 160 300 185" fill="none"/>
+  </g>
+  <text x="200" y="270" text-anchor="middle" fill="#666666" font-size="14" font-family="Arial">Mitsubishi Inverter</text>
+</svg>

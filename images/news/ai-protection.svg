@@ -1,0 +1,45 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="400" fill="#F8F8F8"/>
+  <rect x="50" y="50" width="500" height="300" fill="#FFFFFF" stroke="#004C97" stroke-width="2"/>
+  
+  <!-- Smart IPM Module -->
+  <rect x="150" y="100" width="300" height="150" fill="#004C97" stroke="#000" stroke-width="2" rx="10"/>
+  <text x="300" y="130" text-anchor="middle" fill="#FFFFFF" font-size="16" font-family="Arial" font-weight="bold">Smart IPM</text>
+  
+  <!-- AI Processor -->
+  <circle cx="200" cy="180" r="25" fill="#00A0E3" stroke="#000" stroke-width="1"/>
+  <text x="200" y="185" text-anchor="middle" fill="#FFFFFF" font-size="10" font-family="Arial" font-weight="bold">AI</text>
+  
+  <!-- Protective Elements -->
+  <g fill="#00A0E3" stroke="#000" stroke-width="1">
+    <rect x="250" y="160" width="40" height="40" rx="5"/>
+    <rect x="310" y="160" width="40" height="40" rx="5"/>
+    <rect x="370" y="160" width="40" height="40" rx="5"/>
+  </g>
+  
+  <!-- Labels for protective elements -->
+  <text x="270" y="175" text-anchor="middle" fill="#FFFFFF" font-size="8" font-family="Arial">OCP</text>
+  <text x="270" y="185" text-anchor="middle" fill="#FFFFFF" font-size="8" font-family="Arial">Protect</text>
+  
+  <text x="330" y="175" text-anchor="middle" fill="#FFFFFF" font-size="8" font-family="Arial">OTP</text>
+  <text x="330" y="185" text-anchor="middle" fill="#FFFFFF" font-size="8" font-family="Arial">Monitor</text>
+  
+  <text x="390" y="175" text-anchor="middle" fill="#FFFFFF" font-size="8" font-family="Arial">Predict</text>
+  <text x="390" y="185" text-anchor="middle" fill="#FFFFFF" font-size="8" font-family="Arial">Analytics</text>
+  
+  <!-- Data Flow Arrows -->
+  <g stroke="#00A0E3" stroke-width="2" fill="#00A0E3">
+    <polygon points="230,180 240,175 240,185"/>
+    <polygon points="280,180 290,175 290,185"/>
+    <polygon points="340,180 350,175 350,185"/>
+    <polygon points="400,180 410,175 410,185"/>
+  </g>
+  
+  <!-- Predictive Output -->
+  <rect x="300" y="260" width="120" height="40" fill="#E60012" stroke="#000" stroke-width="1" rx="5"/>
+  <text x="360" y="280" text-anchor="middle" fill="#FFFFFF" font-size="10" font-family="Arial" font-weight="bold">Predictive</text>
+  <text x="360" y="290" text-anchor="middle" fill="#FFFFFF" font-size="10" font-family="Arial" font-weight="bold">Maintenance</text>
+  
+  <!-- Title -->
+  <text x="300" y="370" text-anchor="middle" fill="#666666" font-size="14" font-family="Arial">Smart IPM Modules with AI-Based Protection Features</text>
+</svg>

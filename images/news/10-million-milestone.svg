@@ -1,0 +1,30 @@
+<svg width="600" height="400" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+  <rect width="600" height="400" fill="#F8F8F8"/>
+  <rect x="50" y="50" width="500" height="300" fill="#FFFFFF" stroke="#004C97" stroke-width="2"/>
+  
+  <!-- Milestone celebration -->
+  <circle cx="300" cy="180" r="80" fill="#E60012" stroke="#000" stroke-width="2"/>
+  <text x="300" y="170" text-anchor="middle" fill="#FFFFFF" font-size="24" font-family="Arial" font-weight="bold">10M</text>
+  <text x="300" y="200" text-anchor="middle" fill="#FFFFFF" font-size="16" font-family="Arial">UNITS</text>
+  
+  <!-- IGBT/Power Modules -->
+  <g>
+    <rect x="150" y="280" width="40" height="40" fill="#004C97" stroke="#000" stroke-width="1"/>
+    <rect x="200" y="270" width="40" height="40" fill="#004C97" stroke="#000" stroke-width="1"/>
+    <rect x="250" y="280" width="40" height="40" fill="#004C97" stroke="#000" stroke-width="1"/>
+    <rect x="300" y="270" width="40" height="40" fill="#004C97" stroke="#000" stroke-width="1"/>
+    <rect x="350" y="280" width="40" height="40" fill="#004C97" stroke="#000" stroke-width="1"/>
+    <rect x="400" y="270" width="40" height="40" fill="#004C97" stroke="#000" stroke-width="1"/>
+  </g>
+  
+  <!-- Global Distribution -->
+  <g stroke="#E60012" stroke-width="2">
+    <circle cx="100" cy="100" r="5"/>
+    <circle cx="500" cy="100" r="5"/>
+    <circle cx="150" cy="320" r="5"/>
+    <circle cx="450" cy="320" r="5"/>
+    <circle cx="300" cy="80" r="5"/>
+    <circle cx="300" cy="340" r="5"/>
+  </g>
+  <text x="300" y="370" text-anchor="middle" fill="#666666" font-size="14" font-family="Arial">Mitsubishi Power Electronics Ships 10 Million Units Milestone</text>
+</svg>

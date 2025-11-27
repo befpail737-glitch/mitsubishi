@@ -1,0 +1,10 @@
+<svg width="400" height="300" viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="400" height="300" fill="#FFFFFF" stroke="#CCCCCC" stroke-width="1"/>
+  <rect x="50" y="50" width="300" height="200" fill="#F8F8F8" stroke="#004C97" stroke-width="2"/>
+  <rect x="70" y="70" width="260" height="120" fill="#E60012"/>
+  <rect x="80" y="80" width="240" height="100" fill="#004C97"/>
+  <rect x="90" y="90" width="220" height="60" fill="#FFFFFF"/>
+  <rect x="100" y="100" width="200" height="40" fill="#E60012"/>
+  <circle cx="320" cy="170" r="12" fill="#004C97"/>
+  <text x="200" y="270" text-anchor="middle" fill="#666666" font-size="14" font-family="Arial">Mitsubishi HMI Display</text>
+</svg>

@@ -1,0 +1,108 @@
+做一个“三菱代理（Mitsubishi Distributor）”核心关键词的网站，
+绑定网站域名是 mitsubishi.elec-distributor.com
+技术框架：HTML5 + CSS3 (语义化标签，响应式)。
+部署环境：Cloudflare Pages。
+整体要求：
+SEO优化（百度/Google双重友好）： URL结构清晰，必须是静态URL（如 /products/plc-fx5u/）。必须包含面包屑导航。生成用于SEO的 sitemap.xml 和 robots.txt。
+Meta标签优化： 优化所有页面的 Title, Description, Keywords。
+图片优化： 所有 <img> 标签必须添加 alt 属性，描述内容并包含相关关键词。
+性能优化： 代码精简，移动端加载速度快。
+1. 网站SEO核心配置
+Title (标题): 三菱代理商_授权一级三菱电机代理_力通自动化 (Mitsubishi Electric Distributor)
+Description (描述): 力通是三菱电机(Mitsubishi Electric)官方授权一级代理商，专业供应三菱PLC、伺服电机、变频器、人机界面(HMI)及低压配电产品。现货库存，提供FX5U/iQ-R选型支持、编程技术指导及优势价格，欢迎咨询。
+Keywords (关键词): 三菱代理, 三菱电机代理商, Mitsubishi Distributor, 三菱PLC代理, 三菱伺服代理
+核心关键词布局：
+核心词： 三菱代理, 三菱电机代理商 (Mitsubishi Distributor)
+核心词 + 国际地域： 三菱代理商USA, 三菱代理商Vietnam, 三菱代理商India, 三菱电机代理Germany, 三菱代理Mexico
+产品 + 核心词： 三菱PLC代理, 三菱伺服电机代理, 三菱变频器代理, 三菱HMI代理
+型号/系列 + 核心词： FX5U代理, iQ-R系列代理, MR-J5伺服代理, FR-A800变频器代理
+问题型长尾词： 三菱PLC选型手册, 三菱伺服报警代码查询, 三菱官网代理商查询
+2. 首页 (Homepage)
+设计目标： 展示工业自动化领域的专业性与库存实力。
+英雄横幅 (Hero Banner): 视觉冲击力强，背景使用抽象的自动化产线或电路板SVG图。文案强调：“赋能智能制造 - 三菱电机全系自动化产品一级代理”。
+核心优势 (Why Choose Us):
+原装正品 (Authentic Guarantee)
+现货库存 (Huge Inventory - 强调FX/Q系列现货)
+技术支持 (Technical Support - 强调有专业PLC工程师团队)
+极速发货 (Fast Delivery)
+核心产品领域 (Core Product Areas):
+可编程控制器 (PLC): 涵盖 iQ-R, iQ-F (FX5U), Q系列, L系列。
+伺服系统 (AC Servo): 涵盖 MELSERVO-J5, J4, JE 系列。
+变频器 (Inverter): 涵盖 FR-A800, F800, E800, D700 系列。
+人机界面 (HMI): 涵盖 GOT2000, GOT Simple 系列。
+解决方案与应用 (Solutions): 展示 锂电行业、汽车制造、包装机械、3C电子 等领域的应用能力。
+最新动态 (Latest News): 展示新品发布（如TSN网络产品）或公司参展信息。
+底部CTA: “立即获取三菱自动化配置方案” -> 链接到联系我们。
+3. 产品中心 (Product Center)
+架构要求：
+分类列表页：
+PLC控制器： 介绍小型机(FX)与中大型机(Q/R)的区别。
+伺服系统： 介绍高精度运动控制与总线型伺服优势。
+变频器： 介绍矢量控制与节能应用。
+人机界面： 介绍触摸屏尺寸与网络功能。
+型号表格页 (Model Tables):
+必须使用 Product Schema.org 结构化数据 (JSON-LD)。
+表格列： 型号 (Model Name)、系列 (Series)、电源电压、I/O点数/功率、通讯接口 (Ethernet/CC-Link)、封装/尺寸、库存状态。
+筛选功能： 每列顶部包含筛选项。
+详情页内容增强：
+H1下方描述 (200-300字): 原创描述。例如介绍 FX5U 系列内置模拟量和以太网口的优势，自然融入“三菱FX5U代理”、“三菱小型PLC选型”关键词。
+选型指南入口： 链接到技术文章《三菱 iQ-R 与 Q 系列 PLC 升级替换指南》。
+FAE点评： “工程师视点：为何 MR-J5 伺服是高端锂电设备的首选？其AI预测性维护功能详解。”
+配套/替代： 推荐配套的伺服电缆、接头、扩展模块。
+FAQ模块：
+Q: FX5U支持多少轴脉冲输出？
+Q: MR-J4伺服如何进行一键调谐？
+Q: FR-A800变频器报E.OC1故障怎么处理？
+多样化CTA： “下载FX5U编程手册”、“申请样机测试”、“获取批量报价”、“咨询PLC编程问题”。
+4. 技术支持 (Technical Support)
+分类 (Categories): 选型指南 (Selection Guide)、应用笔记 (App Notes)、故障排查 (Troubleshooting)、软件下载 (Software & Manuals)。
+标签系统 (Tags): 设置如：CC-Link IE TSN, Motion Control, PID控制, GX Works3, Modbus通讯。点击标签聚合文章。
+上下文链接：
+提到 FX5U-32MT/ES 时，链接到对应产品页。
+提到 伺服刚性调整 时，链接到《MR-J5伺服增益调整教程》。
+作者简介： 为主要FAE（如：张工 - 资深电气工程师）创建页面，展示其在三菱自动化领域的10年经验。
+发布5篇技术文章（示例）：
+《新手入门：如何使用 GX Works3 配置 FX5U 以太网通讯？》
+《三菱伺服 MR-J4 与 MR-J5 的区别及升级注意事项》
+《变频器节能方案：FR-F800 在风机水泵中的应用》
+《CC-Link IE TSN 网络在锂电叠片机中的应用优势》
+《三菱触摸屏 GOT2000 远程监控功能配置指南》
+5. 解决方案 (Solutions)
+URL结构： /solutions/lithium-battery/, /solutions/automotive/
+发布5个行业方案：
+锂电池卷绕/叠片机方案： 重点展示 iQ-R + J5伺服 的同步控制。
+物流分拣线方案： 重点展示 FX5U + 变频器 + CC-Link 网络。
+汽车冲压/涂装线方案： 重点展示 Q系列/R系列 的高可靠性。
+恒压供水系统方案： 重点展示 FR-F800 的PID控制功能。
+3C电子锁螺丝机方案： 重点展示 小型PLC + 伺服 的精准定位。
+内容结构：
+方案框图 (Block Diagram): 必须配有SVG或高清图，Alt标签包含“三菱锂电方案拓扑图”。
+核心优势： 例如“微秒级同步”、“抗干扰能力强”。
+推荐BOM清单： 列出 CPU模块、伺服驱动器、伺服电机、HMI型号，并内链到产品详情页。
+6. 新闻中心 (News Center)
+区分板块：
+公司新闻： “力通荣获三菱电机年度优秀代理商奖”。
+行业动态： “2025工业自动化趋势：TSN网络如何改变制造业”。
+Schema标记： 使用 NewsArticle Schema，帮助新闻进入Google News或百度资讯。
+发布5篇内容： 结合当前工业4.0、数字化工厂的热点，解读三菱产品的角色。
+7. 页面设计与素材要求
+SVG图标生成：
+产品图标： 设计代表 PLC（逻辑控制器图标）、伺服（电机图标）、变频器（波形图标）、HMI（屏幕图标）的SVG。
+通用图标： 电话、微信、下载、PDF、设置、搜索等。
+背景图： 生成带有电路走线、脉冲波形、齿轮咬合等科技感、工业感的SVG背景。
+Logo设计： 基于 "Mitsubishi Distributor" 或 "Litong" 设计简洁的SVG Logo，主色调建议使用 三菱红 (Red) 搭配 科技蓝 (Blue) 或 深灰 (Dark Grey)。
+响应式布局： 使用 CSS Grid 和 Flexbox，确保在手机端表格可以横向滚动或堆叠显示，导航栏可折叠。
+8. 关于我们 & 联系我们
+关于我们： 介绍公司作为三菱一级代理的历史，仓库实拍图（用占位符代替），服务过的知名客户（如比亚迪、宁德时代等）。
+联系我们：
+侧边栏悬浮： 始终显示 WhatsApp (+86 15013702378) 和 WeChat (+86 18612518271) 图标。
+联系页面： 网格布局，左侧表单，右侧详细联系方式和地图。
+行动号召： “加微信获取今日三菱现货库存表”。
+9. 内容生成执行清单
+请按照上述要求，为以下页面生成具体的HTML代码和内容文本：
+首页 (index.html)
+产品列表页 (products/index.html)
+产品详情页模板 (products/detail-template.html) - 需包含Schema
+解决方案详情页 (solutions/lithium-battery.html) - 需包含BOM表
+技术文章详情页 (support/article-template.html) - 需包含作者和Tag
+CSS样式表 (style.css) - 包含SVG代码和响应式规则
